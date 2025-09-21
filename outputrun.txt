@@ -1,0 +1,66 @@
+
+TEST1 : INVALID FUEL TYPE
+Enter G for Gas or O for Oil: X
+Error: invalid fuel type
+
+TEST2 : Gas INVALID QUANTITY 
+Enter G for Gas or O for Oil: g
+Enter quantity (litres for gas, cases for oil): 0
+Error: invalid quantity
+
+TEST3 : Oil , invalid quantity
+Enter G for Gas or O for Oil: o
+Enter quantity (litres for gas, cases for oil): -4
+Error: invalid quantity
+
+TEST4: Gas , 5000 Litres , AB
+Enter G for Gas or O for Oil: g
+Enter quantity (litres for gas, cases for oil): 5000
+Enter province (e.g., AB, ON, NS): AB
+
+------- Invoice ------
+Fuel type: Gas        
+Quantity: 5000 litres 
+Subtotal: $4815.00    
+GST (5%): $240.75     
+Total bill: $5055.75  
+---------------------
+
+TEST 5 : Gas , 3000 Litres, ON
+Enter G for Gas or O for Oil: G
+Enter quantity (litres for gas, cases for oil): 3000
+Enter province (e.g., AB, ON, NS): ON
+
+------- Invoice ------
+Fuel type: Gas        
+Quantity: 3000 litres 
+Subtotal: $3210.00    
+GST (13%): $417.30    
+Total bill: $3627.30  
+----------------------
+
+TEST 6 : Oil , 10 cases , AB
+Enter G for Gas or O for Oil: O
+Enter quantity (litres for gas, cases for oil): 10
+Enter province (e.g., AB, ON, NS): AB
+
+------- Invoice ------
+Fuel type: Oil        
+Quantity: 10 cases    
+Subtotal: $137.16     
+GST (5%): $6.86       
+Total bill: $144.02   
+----------------------
+
+TEST 7 : Oil, 5 cases, ON
+Enter G for Gas or O for Oil: O
+Enter quantity (litres for gas, cases for oil): 5
+Enter province (e.g., AB, ON, NS): ON
+
+------- Invoice ------
+Fuel type: Oil        
+Quantity: 5 cases     
+Subtotal: $76.20      
+GST (13%): $9.91      
+Total bill: $86.11    
+----------------------
